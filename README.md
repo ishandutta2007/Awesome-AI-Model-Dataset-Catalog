@@ -1,18 +1,12 @@
-# Awesome-AI-Model-Dataset-Catalog
+# Awesome AI Model & Dataset Catalog
 
-## Top AI Model & Dataset Catalog Ecosystem
+## Top AI Model Registry, Dataset Catalog & Metadata Governance Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on AI Model & Dataset Cataloging, End-to-End Lineage, Metadata Governance & Multimodal Data Discovery*  
-
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on AI Model Cataloging, Dataset Versioning, End-to-End Data Lineage, Metadata Governance & Multimodal Data Discovery*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Model & Dataset Catalogs**. These tools unify discovery, semantic search, end-to-end lineage (connecting raw tables, vector stores, and training datasets to registered models), schema versioning, PII classification, and fine-grained access governance across enterprise data and AI assets.
+This repository tracks notable **SaaS platforms** and **open-source data catalog projects** for **AI Model & Dataset Cataloging**. These tools unify asset discovery, semantic search, end-to-end MLOps lineage (connecting raw lakehouse tables, vector stores, and training datasets to registered models), schema versioning, PII classification, and fine-grained access governance across enterprise data and AI assets.
 
 
 
