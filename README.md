@@ -1,2 +1,132 @@
 # Awesome-AI-Model-Dataset-Catalog
 
+# Top AI Model & Dataset Catalog Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on AI Model & Dataset Cataloging, End-to-End Lineage, Metadata Governance & Multimodal Data Discovery*  
+**Last updated: January 2027**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **AI Model & Dataset Catalogs**. These tools unify discovery, semantic search, end-to-end lineage (connecting raw tables, vector stores, and training datasets to registered models), schema versioning, PII classification, and fine-grained access governance across enterprise data and AI assets.
+
+**Examples** include JFrog AI Catalog, Hugging Face, Weights & Biases, Databricks Unity Catalog, Snowflake Horizon, Alation, Collibra, Atlan, DVC Studio, and Activeloop (the category leaders). 
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, unified metadata and AI asset catalogs, Git-like dataset/model versioning, open table/lakehouse catalogs, and multimodal tensor dataset engines — ideal for data engineers, MLOps architects, AI governance teams, and ML researchers.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[JFrog AI Catalog (Artifactory)](https://jfrog.com)**  
+  Enterprise AI and software catalog providing unified discovery, curation policies, licensing compliance, and security vulnerability metadata across internal and external ML models and datasets.
+
+- **[Hugging Face Hub](https://huggingface.co)**  
+  Leading collaborative AI catalog hosting hundreds of thousands of open datasets, pre-trained models, Croissant JSON-LD metadata descriptors, and interactive dataset viewers.
+
+- **[Weights & Biases (Artifacts & Registry)](https://wandb.ai)**  
+  MLOps and LLMOps platform providing versioned dataset and model catalogs with interactive DAG lineage graphs connecting training runs, evaluation tables, and production models.
+
+- **[Databricks Unity Catalog](https://databricks.com)**  
+  Unified governance and catalog solution for data and AI offering fine-grained RBAC, column/row security, automated lineage across tables, volumes, vector indexes, and MLflow models.
+
+- **[Snowflake Horizon Catalog](https://snowflake.com)**  
+  Built-in governance and discovery catalog for Snowflake AI Data Cloud combining interoperability (Iceberg/Polaris), PII classification, data lineage, and model/feature registry governance.
+
+- **[Alation](https://alation.com)**  
+  AI-powered enterprise data intelligence and catalog platform featuring active metadata governance, behavioral query insights, AI model lineage, and RAG data readiness curation.
+
+- **[Collibra (AI Governance & Data Catalog)](https://collibra.com)**  
+  Enterprise data and AI governance platform linking business glossaries, data privacy policies, training dataset provenance, and registered AI models into an auditable compliance catalog.
+
+- **[Atlan](https://atlan.com)**  
+  Active metadata platform and modern data/AI catalog providing automated lineage, semantic search, governance policies, and integrations across data warehouses, BI tools, and ML registries.
+
+- **[DVC Studio (Iterative)](https://dvc.org)**  
+  Web-based collaboration and catalog UI built on Git and DVC for visualizing, comparing, and managing versioned machine learning datasets, metrics, and model registries.
+
+- **[Activeloop (Deep Lake)](https://activeloop.ai)**  
+  Multi-modal AI database and dataset catalog engineered to store, version, query, and stream massive image, video, audio, and vector datasets directly to PyTorch and TensorFlow.
+
+## Open-Source GitHub Projects
+
+- **[DataHub](https://github.com)**  
+  Leading open-source metadata and AI catalog featuring first-class `MLModel`, `MLModelGroup`, `Dataset`, and `DataFlow` entities with real-time column-level lineage and MCP server support.
+
+- **[OpenMetadata](https://github.com)**  
+  Unified open-source metadata, discovery, and governance platform supporting 80+ connectors, ML model cataloging, automated spaCy PII tagging, and data quality profiling.
+
+- **[Apache Polaris (Incubating)](https://github.com)**  
+  Vendor-neutral, open-source catalog for Apache Iceberg enabling multi-engine interoperability (Spark, Trino, Flink, Snowflake) and centralized table/dataset access governance.
+
+- **[Unity Catalog (Open-Source)](https://github.com)**  
+  Open-source, multi-modal catalog implementation from Databricks supporting open APIs for tabular datasets, unstructured files/volumes, AI tools/functions, and ML models.
+
+- **[Apache Gravitino (Incubating)](https://github.com)**  
+  High-performance, geo-distributed open-source metadata lake managing relational tables, unstructured filesets, messaging topics, and AI/ML model catalogs under unified governance.
+
+- **[Amundsen](https://github.com)**  
+  Popular open-source data discovery and metadata engine powered by Neo4j/Atlas that surfaces dataset popularity, ownership, lineage, and schema details for data scientists.
+
+- **[DVC (Data Version Control)](https://github.com)**  
+  Git-native open-source versioning and catalog tool for large ML datasets and models backed by S3, GCS, Azure Blob, or SSH storage with reproducible data pipelines.
+
+- **[LakeFS](https://github.com)**  
+  Open-source Git-like version control and catalog layer over object storage providing zero-copy branching, tagging, and atomic commits for massive AI data lakes.
+
+- **[Nessie (Project Nessie)](https://github.com)**  
+  Open-source transactional catalog for Apache Iceberg and Delta Lake bringing Git-inspired branches, tags, and time-travel reproducibility to large-scale training datasets.
+
+- **[Hugging Face `datasets` & `huggingface_hub`](https://github.com)**  
+  Open-source Python libraries for discovering, streaming, caching, and publishing Arrow-backed datasets and model repositories with standardized dataset/model cards.
+
+- **[LanceDB / Lance Format](https://github.com)**  
+  Modern open-source columnar data format and multimodal catalog engineered for zero-copy versioning, fast random access, and vector search across AI training datasets.
+
+- **[MLflow Model Registry & Datasets](https://github.com)**  
+  Open-source MLOps catalog tracking registered models, training dataset digests/schemas, evaluation runs, and GenAI prompt artifacts in a unified UI.
+
+- **[Kubeflow Metadata & Model Registry](https://github.com)**  
+  Kubernetes-native open-source catalog tracking ML models, versions, artifact URIs, and dataset lineage across KServe and Kubeflow Pipelines.
+
+- **[OpenLineage & Marquez](https://github.com)**  
+  Open-source reference metadata service implementing the OpenLineage standard to collect, aggregate, and visualize dataset-to-model job lineage in real time.
+
+- **[MLCommons Croissant](https://github.com)**  
+  Open-source standardized JSON-LD metadata format and Python validation library making AI/ML datasets machine-readable and interoperable across Hugging Face, Kaggle, and OpenML.
+
+- **[CKAN](https://github.com)**  
+  World-leading open-source data portal and catalog software used by governments and research institutions to publish, index, and govern open datasets via REST APIs.
+
+### Additional Strong Open-Source Options
+
+- **[OpenML](https://github.com)** for an open-source collaborative platform and REST API cataloging thousands of benchmark ML datasets, tasks, and model runs.
+- **[Pachyderm](https://github.com)** for immutable, data-driven pipeline versioning and automated provenance tracking from raw files to trained models.
+- **[Intake](https://github.com)** for lightweight Python YAML-based data catalogs simplifying discovery and loading across heterogeneous scientific and ML formats.
+- **[Quilt](https://github.com)** for versioning, packaging, and cataloging multi-file scientific and ML datasets on AWS S3.
+- **[Argilla](https://github.com)** for open-source human-in-the-loop dataset curation, RLHF/SFT preference cataloging, and annotation quality tracking.
+
+**Frameworks for building custom systems**: Combine **DataHub** or **OpenMetadata** (enterprise discovery & lineage) with **Apache Polaris** or **Unity Catalog OSS** (multi-modal storage governance), **DVC / LakeFS** (dataset & model versioning), and **MLCommons Croissant** (standardized metadata schemas) for a complete self-hosted AI model & dataset catalog.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- AI model and dataset catalogs should enforce role-based access control (RBAC), PII classification, and immutable provenance tracking to comply with data privacy and AI governance regulations.
+- Self-hosted open-source solutions require proper metadata database backups, search index scaling, and IAM integration.
+
+---
+
+**Made for data engineers, MLOps architects, AI governance teams, and open-source builders.**
