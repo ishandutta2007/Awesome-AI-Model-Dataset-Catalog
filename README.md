@@ -179,3 +179,9 @@ Star the repo if you find it useful!
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-AI-Model-Dataset-Catalog&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-AI-Model-Dataset-Catalog&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome AI Model & Dataset Catalog**! If you found this curated resource helpful, please consider **starring, forking, and sharing** the repository with your team and community.
+
+☕ **[Sponsor / Buy me a coffee on GitHub](https://github.com/sponsors/ishandutta2007)**
