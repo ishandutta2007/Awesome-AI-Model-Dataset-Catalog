@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 🗂️ Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 🌐 Sector Overview & Market Dynamics
 
 The global AI model, dataset, and metadata catalog market is estimated at **$4.5B–$6.0B** in 2026–2027 (growing at ~20%+ CAGR as enterprise GenAI and lakehouse governance converge). The market is **moderately fragmented**, with hyperscale cloud data platforms (Databricks, Snowflake) and collaborative AI hubs (Hugging Face) leading adoption alongside specialized enterprise governance vendors (Collibra, Alation, Atlan) and MLOps/versioning tools.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ The global AI model, dataset, and metadata catalog market is estimated at **$4.5
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[MLflow Model Registry & Datasets](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps catalog tracking registered models, training dataset digests/schemas, evaluation runs, and GenAI prompt artifacts in a unified UI.
@@ -134,7 +134,7 @@ The global AI model, dataset, and metadata catalog market is estimated at **$4.5
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -152,7 +152,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
