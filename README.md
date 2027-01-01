@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[JFrog AI Catalog (Artifactory)](https://jfrog.com)**  
-
-  Enterprise AI and software catalog providing unified discovery, curation policies, licensing compliance, and security vulnerability metadata across internal and external ML models and datasets.
-
-
-
-- **[Hugging Face Hub](https://huggingface.co)**  
-
-  Leading collaborative AI catalog hosting hundreds of thousands of open datasets, pre-trained models, Croissant JSON-LD metadata descriptors, and interactive dataset viewers.
-
-
-
-- **[Weights & Biases (Artifacts & Registry)](https://wandb.ai)**  
-
-  MLOps and LLMOps platform providing versioned dataset and model catalogs with interactive DAG lineage graphs connecting training runs, evaluation tables, and production models.
-
-
-
-- **[Databricks Unity Catalog](https://databricks.com)**  
-
-  Unified governance and catalog solution for data and AI offering fine-grained RBAC, column/row security, automated lineage across tables, volumes, vector indexes, and MLflow models.
-
-
-
-- **[Snowflake Horizon Catalog](https://snowflake.com)**  
-
-  Built-in governance and discovery catalog for Snowflake AI Data Cloud combining interoperability (Iceberg/Polaris), PII classification, data lineage, and model/feature registry governance.
-
-
-
-- **[Alation](https://alation.com)**  
-
-  AI-powered enterprise data intelligence and catalog platform featuring active metadata governance, behavioral query insights, AI model lineage, and RAG data readiness curation.
-
-
-
-- **[Collibra (AI Governance & Data Catalog)](https://collibra.com)**  
-
-  Enterprise data and AI governance platform linking business glossaries, data privacy policies, training dataset provenance, and registered AI models into an auditable compliance catalog.
-
-
-
-- **[Atlan](https://atlan.com)**  
-
-  Active metadata platform and modern data/AI catalog providing automated lineage, semantic search, governance policies, and integrations across data warehouses, BI tools, and ML registries.
-
-
-
-- **[DVC Studio (Iterative)](https://dvc.org)**  
-
-  Web-based collaboration and catalog UI built on Git and DVC for visualizing, comparing, and managing versioned machine learning datasets, metrics, and model registries.
-
-
-
-- **[Activeloop (Deep Lake)](https://activeloop.ai)**  
-
-  Multi-modal AI database and dataset catalog engineered to store, version, query, and stream massive image, video, audio, and vector datasets directly to PyTorch and TensorFlow.
+| Product | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[JFrog AI Catalog (Artifactory)](https://jfrog.com)** | Enterprise AI and software catalog providing unified discovery, curation policies, licensing compliance, and security vulnerability metadata across internal and external ML models and datasets. | Starts at **$150/mo** (Pro Cloud) | **$0 Free Tier**: 2 GB storage, 10 GB/mo transfer |
+| **[Hugging Face Hub](https://huggingface.co)** | Leading collaborative AI catalog hosting hundreds of thousands of open datasets, pre-trained models, Croissant JSON-LD metadata descriptors, and interactive dataset viewers. | Starts at **$9/mo** (PRO) | **$0 Free Tier**: 100 GB private storage, 3.5 min/day ZeroGPU |
+| **[Weights & Biases (Artifacts & Registry)](https://wandb.ai)** | MLOps and LLMOps platform providing versioned dataset and model catalogs with interactive DAG lineage graphs connecting training runs, evaluation tables, and production models. | Starts at **$60/mo** (Pro) | **$0 Free Tier**: Up to 5 seats, 5 GB storage/mo |
+| **[Databricks Unity Catalog](https://databricks.com)** | Unified governance and catalog solution for data and AI offering fine-grained RBAC, column/row security, automated lineage across tables, volumes, vector indexes, and MLflow models. | Starts at **$0.07/DBU** (~$15/mo min.) | **14-day free trial** ($400 credits) + Free Community Edition |
+| **[Snowflake Horizon Catalog](https://snowflake.com)** | Built-in governance and discovery catalog for Snowflake AI Data Cloud combining interoperability (Iceberg/Polaris), PII classification, data lineage, and model/feature registry governance. | Starts at **$2.00/credit** (~$25/mo min.) | **30-day free trial** ($400 credits, no CC required) |
+| **[Alation](https://alation.com)** | AI-powered enterprise data intelligence and catalog platform featuring active metadata governance, behavioral query insights, AI model lineage, and RAG data readiness curation. | Starts at **$4,167/mo** ($50k/yr est.) | **14-day guided trial** / sandbox environment |
+| **[Collibra (AI Governance & Data Catalog)](https://collibra.com)** | Enterprise data and AI governance platform linking business glossaries, data privacy policies, training dataset provenance, and registered AI models into an auditable compliance catalog. | Starts at **$4,167/mo** ($50k/yr est.) | **14-day guided trial** / sandbox environment |
+| **[Atlan](https://atlan.com)** | Active metadata platform and modern data/AI catalog providing automated lineage, semantic search, governance policies, and integrations across data warehouses, BI tools, and ML registries. | Starts at **$3,000/mo** ($36k/yr est.) | **14-day guided trial** / sandbox environment |
+| **[DVC Studio (Iterative)](https://dvc.org)** | Web-based collaboration and catalog UI built on Git and DVC for visualizing, comparing, and managing versioned machine learning datasets, metrics, and model registries. | Starts at **$20/user/mo** (Team) | **$0 Free Tier**: Up to 2–5 collaborators, unlimited repos |
+| **[Activeloop (Deep Lake)](https://activeloop.ai)** | Multi-modal AI database and dataset catalog engineered to store, version, query, and stream massive image, video, audio, and vector datasets directly to PyTorch and TensorFlow. | Starts at **$0.25/1k traces** (PAYG) | **$0 Basic Tier**: $15 credits, 150k traces & 1.5M queries/mo |
 
 
 
