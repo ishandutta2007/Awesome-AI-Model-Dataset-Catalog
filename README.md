@@ -1,3 +1,5 @@
+![Awesome AI Model & Dataset Catalog Banner](assets/banner.svg)
+
 # Awesome AI Model & Dataset Catalog
 
 ## Top AI Model Registry, Dataset Catalog & Metadata Governance Ecosystem

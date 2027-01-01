@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="340" role="img" aria-label="Awesome AI Model &amp; Dataset Catalog Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 800; fill: #f8fafc; font-size: 40px; letter-spacing: -0.5px; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 400; fill: #cbd5e1; font-size: 18px; }
+    .pill-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 600; fill: #e2e8f0; font-size: 13px; }
+    .node-label { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94a3b8; font-size: 11px; }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.85; }
+    }
+    .float-1 { animation: floatSlow 6s ease-in-out infinite; }
+    .float-2 { animation: floatSlow 7.5s ease-in-out infinite 1s; }
+    .pulse { animation: pulseGlow 4s ease-in-out infinite; }
+  </style>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="340" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Orbs (Background) -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)" class="pulse"/>
+  <circle cx="980" cy="250" r="200" fill="url(#orb2)" class="pulse"/>
+
+  <!-- Decorative Lineage Graph (Right Background) -->
+  <g opacity="0.45" class="float-1">
+    <path d="M 880 85 C 940 85, 940 155, 1000 155" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5,5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 880 225 C 940 225, 940 155, 1000 155" fill="none" stroke="#818cf8" stroke-width="2" stroke-dasharray="5,5">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <rect x="780" y="65" width="100" height="36" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+    <text x="830" y="87" text-anchor="middle" class="node-label">Dataset v2.4</text>
+
+    <rect x="780" y="205" width="100" height="36" rx="8" fill="#1e293b" stroke="#818cf8" stroke-width="1.2"/>
+    <text x="830" y="227" text-anchor="middle" class="node-label">Vector Store</text>
+
+    <rect x="1000" y="135" width="115" height="40" rx="8" fill="#1e293b" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="1057" y="159" text-anchor="middle" class="node-label">Model Registry</text>
+  </g>
+
+  <!-- Foreground Content (Higher Paint Order) -->
+  <g transform="translate(64, 96)">
+    <rect x="0" y="-34" width="150" height="24" rx="12" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+    <text x="75" y="-18" text-anchor="middle" class="pill-text" fill="#c7d2fe">AWESOME CATALOG</text>
+
+    <text x="0" y="22" class="title">Awesome AI Model &amp; Dataset Catalog</text>
+    <text x="0" y="58" class="subtitle">Curated SaaS &amp; Open-Source Ecosystem for Model Registries, Dataset Versioning &amp; Lineage</text>
+
+    <rect x="0" y="78" width="420" height="3" rx="1.5" fill="url(#accent-line)"/>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 108)" class="float-2">
+      <rect x="0" y="0" width="128" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+      <text x="64" y="19" text-anchor="middle" class="pill-text">Model Registry</text>
+
+      <rect x="142" y="0" width="146" height="30" rx="15" fill="#1e293b" stroke="#6366f1" stroke-width="1"/>
+      <text x="215" y="19" text-anchor="middle" class="pill-text">Dataset Versioning</text>
+
+      <rect x="302" y="0" width="152" height="30" rx="15" fill="#1e293b" stroke="#a855f7" stroke-width="1"/>
+      <text x="378" y="19" text-anchor="middle" class="pill-text">End-to-End Lineage</text>
+
+      <rect x="468" y="0" width="170" height="30" rx="15" fill="#1e293b" stroke="#14b8a6" stroke-width="1"/>
+      <text x="553" y="19" text-anchor="middle" class="pill-text">Metadata Governance</text>
+    </g>
+  </g>
+</svg>
