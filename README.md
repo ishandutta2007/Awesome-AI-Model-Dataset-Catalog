@@ -63,117 +63,74 @@ The global AI model, dataset, and metadata catalog market is estimated at **$4.5
 
 ## Open-Source GitHub Projects
 
-
-
-- **[DataHub](https://github.com)**  
-
-  Leading open-source metadata and AI catalog featuring first-class `MLModel`, `MLModelGroup`, `Dataset`, and `DataFlow` entities with real-time column-level lineage and MCP server support.
-
-
-
-- **[OpenMetadata](https://github.com)**  
-
-  Unified open-source metadata, discovery, and governance platform supporting 80+ connectors, ML model cataloging, automated spaCy PII tagging, and data quality profiling.
-
-
-
-- **[Apache Polaris (Incubating)](https://github.com)**  
-
-  Vendor-neutral, open-source catalog for Apache Iceberg enabling multi-engine interoperability (Spark, Trino, Flink, Snowflake) and centralized table/dataset access governance.
-
-
-
-- **[Unity Catalog (Open-Source)](https://github.com)**  
-
-  Open-source, multi-modal catalog implementation from Databricks supporting open APIs for tabular datasets, unstructured files/volumes, AI tools/functions, and ML models.
-
-
-
-- **[Apache Gravitino (Incubating)](https://github.com)**  
-
-  High-performance, geo-distributed open-source metadata lake managing relational tables, unstructured filesets, messaging topics, and AI/ML model catalogs under unified governance.
-
-
-
-- **[Amundsen](https://github.com)**  
-
-  Popular open-source data discovery and metadata engine powered by Neo4j/Atlas that surfaces dataset popularity, ownership, lineage, and schema details for data scientists.
-
-
-
-- **[DVC (Data Version Control)](https://github.com)**  
-
-  Git-native open-source versioning and catalog tool for large ML datasets and models backed by S3, GCS, Azure Blob, or SSH storage with reproducible data pipelines.
-
-
-
-- **[LakeFS](https://github.com)**  
-
-  Open-source Git-like version control and catalog layer over object storage providing zero-copy branching, tagging, and atomic commits for massive AI data lakes.
-
-
-
-- **[Nessie (Project Nessie)](https://github.com)**  
-
-  Open-source transactional catalog for Apache Iceberg and Delta Lake bringing Git-inspired branches, tags, and time-travel reproducibility to large-scale training datasets.
-
-
-
-- **[Hugging Face `datasets` & `huggingface_hub`](https://github.com)**  
-
-  Open-source Python libraries for discovering, streaming, caching, and publishing Arrow-backed datasets and model repositories with standardized dataset/model cards.
-
-
-
-- **[LanceDB / Lance Format](https://github.com)**  
-
-  Modern open-source columnar data format and multimodal catalog engineered for zero-copy versioning, fast random access, and vector search across AI training datasets.
-
-
-
-- **[MLflow Model Registry & Datasets](https://github.com)**  
-
+- **[MLflow Model Registry & Datasets](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps catalog tracking registered models, training dataset digests/schemas, evaluation runs, and GenAI prompt artifacts in a unified UI.
 
+- **[Hugging Face `datasets`](https://github.com/huggingface/datasets)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/datasets?style=social&color=white)](https://github.com/huggingface/datasets/stargazers)  
+  Open-source Python library for discovering, streaming, caching, and publishing Arrow-backed ML datasets with standardized dataset cards.
 
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  Unified open-source metadata, discovery, and governance platform supporting 80+ connectors, ML model cataloging, automated spaCy PII tagging, and data quality profiling.
 
-- **[Kubeflow Metadata & Model Registry](https://github.com)**  
+- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+  Git-native open-source versioning and catalog tool for large ML datasets and models backed by S3, GCS, Azure Blob, or SSH storage with reproducible data pipelines.
 
-  Kubernetes-native open-source catalog tracking ML models, versions, artifact URIs, and dataset lineage across KServe and Kubeflow Pipelines.
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+  Leading open-source metadata and AI catalog featuring first-class `MLModel`, `MLModelGroup`, `Dataset`, and `DataFlow` entities with real-time column-level lineage and MCP server support.
 
+- **[Deep Lake (Activeloop)](https://github.com/activeloopai/deeplake)** [![GitHub stars](https://img.shields.io/github/stars/activeloopai/deeplake?style=social&color=white)](https://github.com/activeloopai/deeplake/stargazers)  
+  Open-source multimodal AI database and dataset catalog for storing, versioning, querying, and streaming image, video, audio, and vector datasets to PyTorch and TensorFlow.
 
+- **[LanceDB / Lance Format](https://github.com/lancedb/lance)** [![GitHub stars](https://img.shields.io/github/stars/lancedb/lance?style=social&color=white)](https://github.com/lancedb/lance/stargazers)  
+  Modern open-source columnar data format and multimodal catalog engineered for zero-copy versioning, fast random access, and vector search across AI training datasets.
 
-- **[OpenLineage & Marquez](https://github.com)**  
+- **[Pachyderm](https://github.com/pachyderm/pachyderm)** [![GitHub stars](https://img.shields.io/github/stars/pachyderm/pachyderm?style=social&color=white)](https://github.com/pachyderm/pachyderm/stargazers)  
+  Immutable, data-driven pipeline versioning and automated provenance tracking from raw files to trained models.
 
-  Open-source reference metadata service implementing the OpenLineage standard to collect, aggregate, and visualize dataset-to-model job lineage in real time.
+- **[LakeFS](https://github.com/treeverse/lakeFS)** [![GitHub stars](https://img.shields.io/github/stars/treeverse/lakeFS?style=social&color=white)](https://github.com/treeverse/lakeFS/stargazers)  
+  Open-source Git-like version control and catalog layer over object storage providing zero-copy branching, tagging, and atomic commits for massive AI data lakes.
 
+- **[Argilla](https://github.com/argilla-io/argilla)** [![GitHub stars](https://img.shields.io/github/stars/argilla-io/argilla?style=social&color=white)](https://github.com/argilla-io/argilla/stargazers)  
+  Open-source human-in-the-loop dataset curation, RLHF/SFT preference cataloging, and annotation quality tracking.
 
-
-- **[MLCommons Croissant](https://github.com)**  
-
-  Open-source standardized JSON-LD metadata format and Python validation library making AI/ML datasets machine-readable and interoperable across Hugging Face, Kaggle, and OpenML.
-
-
-
-- **[CKAN](https://github.com)**  
-
+- **[CKAN](https://github.com/ckan/ckan)** [![GitHub stars](https://img.shields.io/github/stars/ckan/ckan?style=social&color=white)](https://github.com/ckan/ckan/stargazers)  
   World-leading open-source data portal and catalog software used by governments and research institutions to publish, index, and govern open datasets via REST APIs.
 
+- **[Amundsen](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+  Popular open-source data discovery and metadata engine powered by Neo4j/Atlas that surfaces dataset popularity, ownership, lineage, and schema details for data scientists.
 
+- **[Unity Catalog (Open-Source)](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
+  Open-source, multi-modal catalog implementation from Databricks supporting open APIs for tabular datasets, unstructured files/volumes, AI tools/functions, and ML models.
 
-### Additional Strong Open-Source Options
+- **[Hugging Face `huggingface_hub`](https://github.com/huggingface/huggingface_hub)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=social&color=white)](https://github.com/huggingface/huggingface_hub/stargazers)  
+  Official Python client for interacting with the Hugging Face Hub to download, upload, version, and catalog models and datasets programmatically.
 
+- **[Apache Gravitino (Incubating)](https://github.com/apache/gravitino)** [![GitHub stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
+  High-performance, geo-distributed open-source metadata lake managing relational tables, unstructured filesets, messaging topics, and AI/ML model catalogs under unified governance.
 
+- **[OpenLineage & Marquez](https://github.com/MarquezProject/marquez)** [![GitHub stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
+  Open-source reference metadata service implementing the OpenLineage standard to collect, aggregate, and visualize dataset-to-model job lineage in real time.
 
-- **[OpenML](https://github.com)** for an open-source collaborative platform and REST API cataloging thousands of benchmark ML datasets, tasks, and model runs.
+- **[Apache Polaris (Incubating)](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
+  Vendor-neutral, open-source catalog for Apache Iceberg enabling multi-engine interoperability (Spark, Trino, Flink, Snowflake) and centralized table/dataset access governance.
 
-- **[Pachyderm](https://github.com)** for immutable, data-driven pipeline versioning and automated provenance tracking from raw files to trained models.
+- **[Nessie (Project Nessie)](https://github.com/projectnessie/nessie)** [![GitHub stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers)  
+  Open-source transactional catalog for Apache Iceberg and Delta Lake bringing Git-inspired branches, tags, and time-travel reproducibility to large-scale training datasets.
 
-- **[Intake](https://github.com)** for lightweight Python YAML-based data catalogs simplifying discovery and loading across heterogeneous scientific and ML formats.
+- **[Quilt](https://github.com/quiltdata/quilt)** [![GitHub stars](https://img.shields.io/github/stars/quiltdata/quilt?style=social&color=white)](https://github.com/quiltdata/quilt/stargazers)  
+  Versioning, packaging, and cataloging multi-file scientific and ML datasets on AWS S3.
 
-- **[Quilt](https://github.com)** for versioning, packaging, and cataloging multi-file scientific and ML datasets on AWS S3.
+- **[Intake](https://github.com/intake/intake)** [![GitHub stars](https://img.shields.io/github/stars/intake/intake?style=social&color=white)](https://github.com/intake/intake/stargazers)  
+  Lightweight Python YAML-based data catalogs simplifying discovery and loading across heterogeneous scientific and ML formats.
 
-- **[Argilla](https://github.com)** for open-source human-in-the-loop dataset curation, RLHF/SFT preference cataloging, and annotation quality tracking.
+- **[MLCommons Croissant](https://github.com/mlcommons/croissant)** [![GitHub stars](https://img.shields.io/github/stars/mlcommons/croissant?style=social&color=white)](https://github.com/mlcommons/croissant/stargazers)  
+  Open-source standardized JSON-LD metadata format and Python validation library making AI/ML datasets machine-readable and interoperable across Hugging Face, Kaggle, and OpenML.
+
+- **[OpenML](https://github.com/openml/OpenML)** [![GitHub stars](https://img.shields.io/github/stars/openml/OpenML?style=social&color=white)](https://github.com/openml/OpenML/stargazers)  
+  Open-source collaborative platform and REST API cataloging thousands of benchmark ML datasets, tasks, and model runs.
+
+- **[Kubeflow Metadata & Model Registry](https://github.com/kubeflow/model-registry)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/model-registry?style=social&color=white)](https://github.com/kubeflow/model-registry/stargazers)  
+  Kubernetes-native open-source catalog tracking ML models, versions, artifact URIs, and dataset lineage across KServe and Kubeflow Pipelines.
 
 
 
